@@ -23,7 +23,7 @@ Valutare quantitativamente quanta informazione sui tassi di switching fenotipico
 CompGen/
 │
 ├── data/                        # Dataset reali (10x Genomics Visium)
-│   ├── HCC3.csv                 # Epatocarcinoma — campione ad alta plasticità EMT
+│   ├── HCC3.csv                 # Epatocarcinoma — campione ad alta plasticità
 │   └── ICC.csv                  # Colangiocarcinoma — campione a plasticità moderata
 │
 ├── Simulated_analysis.ipynb     # Validazione su dati sintetici (ground truth noto)
@@ -34,7 +34,7 @@ CompGen/
 ├── tumor_simulation.py          # Simulatore del modello (da Ruoppolo)
 ├── utils.py                     # Statistiche spaziali: Moran's I, cladi (da Ruoppolo)
 │
-└── Project_Proposal.pdf         # Proposta iniziale del progetto
+└── Project_Proposal.pdf         # Proposta iniziale del progetto. Il proposal ha subito delle variazioni specificate all'interno del notebook sui dati simulati
 ```
 
 ---
